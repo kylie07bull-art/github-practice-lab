@@ -1,6 +1,7 @@
 Western Australia Grid Analysis: Rooftop Solar vs. Data Centres & EVs
 
 An end-to-end data science portfolio project examining whether AI data centres and electric vehicles will overwhelm Western Australia's South West Interconnected System (SWIS), using official 10-year forecast data from the Australian Energy Market Operator (2026 WEM ESOO).
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/5acfbf11-4ee5-44eb-b91a-1114234bd55d" />
 
 Key Findings (2025–26 to 2035–36)
 
